@@ -1,0 +1,680 @@
+# Dictionnaire orthographique somali (af-Soomaali), version 0.2.0
+# InnoVAI Djibouti — https://innovaidj.ai — licence MPL 2.0 / LGPL 3.0 / GPL 3.0 (au choix)
+SET UTF-8
+LANG so_SO
+FLAG UTF-8
+
+# Lettres essayées pour les suggestions, des plus fréquentes aux plus rares en somali.
+TRY aoiuernldyhskgbmwtcxqfjeAOIUERNLDYHSKGBMWTCXQFJ'
+WORDCHARS '’
+ICONV 1
+ICONV ’ '
+
+# Disposition QWERTY (claviers somalis courants).
+KEY qwertyuiop|asdfghjkl|zxcvbnm|qaw|wse|edr|rft|tgy|yhu|uji|iko|olp|azs|sxd|dcf|fvg|gbh|hnj|jmk
+
+MAXDIFF 4
+ONLYMAXDIFF
+MAXNGRAMSUGS 4
+# Ne pas proposer de couper un mot en deux (ya agoona) : les mots soudés sont traités par la grammaire.
+NOSPLITSUGS
+
+# Confusions fréquentes à l'écrit : longueur des voyelles, gémination, digrammes, consonnes
+# pharyngales et coup de glotte.
+REP 54
+REP a aa
+REP aa a
+REP e ee
+REP ee e
+REP i ii
+REP ii i
+REP o oo
+REP oo o
+REP u uu
+REP uu u
+REP b bb
+REP bb b
+REP d dd
+REP dd d
+REP g gg
+REP gg g
+REP l ll
+REP ll l
+REP m mm
+REP mm m
+REP n nn
+REP nn n
+REP r rr
+REP rr r
+REP d dh
+REP dh d
+REP k kh
+REP kh k
+REP h kh
+REP s sh
+REP sh s
+REP h x
+REP x h
+REP k q
+REP q k
+REP g q
+REP q g
+REP c '
+REP ' c
+REP a ca
+REP ca a
+REP ' 
+REP ey ay
+REP ay ey
+REP ow aw
+REP aw ow
+REP ei ey
+REP ai ay
+REP ch j
+REP th t
+REP ph f
+REP p b
+REP v f
+REP z s
+
+# Formes rejetées que les affixes recréeraient
+FORBIDDENWORD !
+
+# masculin en -ka (dalka, ninkii)
+SFX K Y 35
+SFX K 0 ka/NE [^aeiou']
+SFX K 0 ku/NE [^aeiou']
+SFX K 0 kii/NE [^aeiou']
+SFX K 0 kan/NE [^aeiou']
+SFX K 0 kaan/NE [^aeiou']
+SFX K 0 kaas/NE [^aeiou']
+SFX K 0 kaasi/NE [^aeiou']
+SFX K 0 kani/NE [^aeiou']
+SFX K 0 kaa/NE [^aeiou']
+SFX K 0 kee/NE [^aeiou']
+SFX K 0 kasta/NE [^aeiou']
+SFX K 0 kiisa/NE [^aeiou']
+SFX K 0 kiisii/NE [^aeiou']
+SFX K 0 kiisu/NE [^aeiou']
+SFX K 0 keeda/NE [^aeiou']
+SFX K 0 keedii/NE [^aeiou']
+SFX K 0 keedu/NE [^aeiou']
+SFX K 0 kooda/NE [^aeiou']
+SFX K 0 koodii/NE [^aeiou']
+SFX K 0 koodu/NE [^aeiou']
+SFX K 0 kayga/NE [^aeiou']
+SFX K 0 kaygii/NE [^aeiou']
+SFX K 0 kaygu/NE [^aeiou']
+SFX K 0 keyga/NE [^aeiou']
+SFX K 0 kaaga/NE [^aeiou']
+SFX K 0 kaagii/NE [^aeiou']
+SFX K 0 kaagu/NE [^aeiou']
+SFX K 0 kaada/NE [^aeiou']
+SFX K 0 keena/NE [^aeiou']
+SFX K 0 keenii/NE [^aeiou']
+SFX K 0 keenu/NE [^aeiou']
+SFX K 0 keenna/NE [^aeiou']
+SFX K 0 kayaga/NE [^aeiou']
+SFX K 0 kiina/NE [^aeiou']
+SFX K 0 kiinna/NE [^aeiou']
+
+# masculin en -ga (guriga, buugga)
+SFX G Y 34
+SFX G 0 ga/NE .
+SFX G 0 gu/NE .
+SFX G 0 gii/NE .
+SFX G 0 gan/NE .
+SFX G 0 gaan/NE .
+SFX G 0 gaas/NE .
+SFX G 0 gaasi/NE .
+SFX G 0 gani/NE .
+SFX G 0 gaa/NE .
+SFX G 0 gee/NE .
+SFX G 0 giisa/NE .
+SFX G 0 giisii/NE .
+SFX G 0 giisu/NE .
+SFX G 0 geeda/NE .
+SFX G 0 geedii/NE .
+SFX G 0 geedu/NE .
+SFX G 0 gooda/NE .
+SFX G 0 goodii/NE .
+SFX G 0 goodu/NE .
+SFX G 0 gayga/NE .
+SFX G 0 gaygii/NE .
+SFX G 0 gaygu/NE .
+SFX G 0 geyga/NE .
+SFX G 0 gaaga/NE .
+SFX G 0 gaagii/NE .
+SFX G 0 gaagu/NE .
+SFX G 0 gaada/NE .
+SFX G 0 geena/NE .
+SFX G 0 geenii/NE .
+SFX G 0 geenu/NE .
+SFX G 0 geenna/NE .
+SFX G 0 gayaga/NE .
+SFX G 0 giina/NE .
+SFX G 0 giinna/NE .
+
+# masculin en -ha après voyelle
+SFX H Y 34
+SFX H 0 ha/NE [aeiou]
+SFX H 0 hu/NE [aeiou]
+SFX H 0 hii/NE [aeiou]
+SFX H 0 han/NE [aeiou]
+SFX H 0 haan/NE [aeiou]
+SFX H 0 haas/NE [aeiou]
+SFX H 0 haasi/NE [aeiou]
+SFX H 0 hani/NE [aeiou]
+SFX H 0 haa/NE [aeiou]
+SFX H 0 hee/NE [aeiou]
+SFX H 0 hiisa/NE [aeiou]
+SFX H 0 hiisii/NE [aeiou]
+SFX H 0 hiisu/NE [aeiou]
+SFX H 0 heeda/NE [aeiou]
+SFX H 0 heedii/NE [aeiou]
+SFX H 0 heedu/NE [aeiou]
+SFX H 0 hooda/NE [aeiou]
+SFX H 0 hoodii/NE [aeiou]
+SFX H 0 hoodu/NE [aeiou]
+SFX H 0 hayga/NE [aeiou]
+SFX H 0 haygii/NE [aeiou]
+SFX H 0 haygu/NE [aeiou]
+SFX H 0 heyga/NE [aeiou]
+SFX H 0 haaga/NE [aeiou]
+SFX H 0 haagii/NE [aeiou]
+SFX H 0 haagu/NE [aeiou]
+SFX H 0 haada/NE [aeiou]
+SFX H 0 heena/NE [aeiou]
+SFX H 0 heenu/NE [aeiou]
+SFX H 0 heenna/NE [aeiou]
+SFX H 0 hayaga/NE [aeiou]
+SFX H 0 hayagii/NE [aeiou]
+SFX H 0 hayada/NE [aeiou]
+SFX H 0 hiina/NE [aeiou]
+
+# article élidé après c, x, q, h, ' (magaca, gabadha)
+SFX Z Y 39
+SFX Z 0 a/NE [cxqh']
+SFX Z 0 u/NE [cxqh']
+SFX Z 0 ii/NE [cxqh']
+SFX Z 0 an/NE [cxqh']
+SFX Z 0 aan/NE [cxqh']
+SFX Z 0 aas/NE [cxqh']
+SFX Z 0 aasi/NE [cxqh']
+SFX Z 0 ani/NE [cxqh']
+SFX Z 0 aa/NE [cxqh']
+SFX Z 0 ee/NE [cxqh']
+SFX Z 0 iisa/NE [cxqh']
+SFX Z 0 iisii/NE [cxqh']
+SFX Z 0 iisu/NE [cxqh']
+SFX Z 0 eeda/NE [cxqh']
+SFX Z 0 eedii/NE [cxqh']
+SFX Z 0 eedu/NE [cxqh']
+SFX Z 0 ooda/NE [cxqh']
+SFX Z 0 oodii/NE [cxqh']
+SFX Z 0 oodu/NE [cxqh']
+SFX Z 0 ayga/NE [cxqh']
+SFX Z 0 aygii/NE [cxqh']
+SFX Z 0 aygu/NE [cxqh']
+SFX Z 0 eyga/NE [cxqh']
+SFX Z 0 aaga/NE [cxqh']
+SFX Z 0 aagii/NE [cxqh']
+SFX Z 0 aagu/NE [cxqh']
+SFX Z 0 ayda/NE [cxqh']
+SFX Z 0 eyda/NE [cxqh']
+SFX Z 0 aada/NE [cxqh']
+SFX Z 0 aadii/NE [cxqh']
+SFX Z 0 aadu/NE [cxqh']
+SFX Z 0 eena/NE [cxqh']
+SFX Z 0 eenii/NE [cxqh']
+SFX Z 0 eenu/NE [cxqh']
+SFX Z 0 eenna/NE [cxqh']
+SFX Z 0 ayaga/NE [cxqh']
+SFX Z 0 ayada/NE [cxqh']
+SFX Z 0 iina/NE [cxqh']
+SFX Z 0 iinna/NE [cxqh']
+
+# pluriel en -o : naago → naagaha, naagihii
+SFX A Y 48
+SFX A o aha/NE o
+SFX A o ahu/NE o
+SFX A o ahii/NE o
+SFX A o ahan/NE o
+SFX A o ahaan/NE o
+SFX A o ahaas/NE o
+SFX A o ahaasi/NE o
+SFX A o ahani/NE o
+SFX A o ahaa/NE o
+SFX A o ahee/NE o
+SFX A o ahiisa/NE o
+SFX A o ahiisii/NE o
+SFX A o ahiisu/NE o
+SFX A o aheeda/NE o
+SFX A o aheedii/NE o
+SFX A o aheedu/NE o
+SFX A o ahooda/NE o
+SFX A o ahoodii/NE o
+SFX A o ahoodu/NE o
+SFX A o ahayga/NE o
+SFX A o ahaygii/NE o
+SFX A o ahaygu/NE o
+SFX A o aheyga/NE o
+SFX A o ahaaga/NE o
+SFX A o ahaagii/NE o
+SFX A o ahaagu/NE o
+SFX A o ahaada/NE o
+SFX A o ahaadu/NE o
+SFX A o aheena/NE o
+SFX A o aheenii/NE o
+SFX A o aheenu/NE o
+SFX A o aheenna/NE o
+SFX A o aheennii/NE o
+SFX A o ahayaga/NE o
+SFX A o ahayagii/NE o
+SFX A o ahayada/NE o
+SFX A o ahiina/NE o
+SFX A o ahiinna/NE o
+SFX A o iha/NE o
+SFX A o ihu/NE o
+SFX A o ihii/NE o
+SFX A o ihiisa/NE o
+SFX A o ihiisii/NE o
+SFX A o ihiisu/NE o
+SFX A o ihiina/NE o
+SFX A o ihiinii/NE o
+SFX A o ihiinna/NE o
+SFX A o uhu/NE o
+
+# nom en -e : aabbe → aabbaha, aabbihii
+SFX B Y 57
+SFX B e aha/NE e
+SFX B e ahu/NE e
+SFX B e ahii/NE e
+SFX B e ahan/NE e
+SFX B e ahaan/NE e
+SFX B e ahaas/NE e
+SFX B e ahaasi/NE e
+SFX B e ahani/NE e
+SFX B e ahaa/NE e
+SFX B e ahee/NE e
+SFX B e ahiisa/NE e
+SFX B e ahiisii/NE e
+SFX B e ahiisu/NE e
+SFX B e aheeda/NE e
+SFX B e aheedii/NE e
+SFX B e aheedu/NE e
+SFX B e ahooda/NE e
+SFX B e ahoodii/NE e
+SFX B e ahoodu/NE e
+SFX B e ahayga/NE e
+SFX B e ahaygii/NE e
+SFX B e ahaygu/NE e
+SFX B e aheyga/NE e
+SFX B e aheygii/NE e
+SFX B e ahaaga/NE e
+SFX B e ahaagii/NE e
+SFX B e ahaagu/NE e
+SFX B e ahaada/NE e
+SFX B e ahaadu/NE e
+SFX B e aheena/NE e
+SFX B e aheenii/NE e
+SFX B e aheenu/NE e
+SFX B e aheenna/NE e
+SFX B e aheennii/NE e
+SFX B e ahayaga/NE e
+SFX B e ahayagii/NE e
+SFX B e ahayada/NE e
+SFX B e ahiina/NE e
+SFX B e ahiinna/NE e
+SFX B e iha/NE e
+SFX B e ihu/NE e
+SFX B e ihii/NE e
+SFX B e ihiisa/NE e
+SFX B e ihiisii/NE e
+SFX B e ihiisu/NE e
+SFX B e ihiina/NE e
+SFX B e ihiinna/NE e
+SFX B e eha/NE e
+SFX B e ehee/NE e
+SFX B e ehiisa/NE e
+SFX B e eheeda/NE e
+SFX B e eheedii/NE e
+SFX B e eheedu/NE e
+SFX B e eheyga/NE e
+SFX B e eheena/NE e
+SFX B e eheenu/NE e
+SFX B e eheenna/NE e
+
+# féminin en -ta (naagta)
+SFX T Y 33
+SFX T 0 ta/NE [^aeiou']
+SFX T 0 tu/NE [^aeiou']
+SFX T 0 tii/NE [^aeiou']
+SFX T 0 tan/NE [^aeiou']
+SFX T 0 taan/NE [^aeiou']
+SFX T 0 taas/NE [^aeiou']
+SFX T 0 taasi/NE [^aeiou']
+SFX T 0 tani/NE [^aeiou']
+SFX T 0 taa/NE [^aeiou']
+SFX T 0 tee/NE [^aeiou']
+SFX T 0 tiisa/NE [^aeiou']
+SFX T 0 tiisii/NE [^aeiou']
+SFX T 0 tiisu/NE [^aeiou']
+SFX T 0 teeda/NE [^aeiou']
+SFX T 0 teedii/NE [^aeiou']
+SFX T 0 teedu/NE [^aeiou']
+SFX T 0 tooda/NE [^aeiou']
+SFX T 0 toodii/NE [^aeiou']
+SFX T 0 toodu/NE [^aeiou']
+SFX T 0 tayda/NE [^aeiou']
+SFX T 0 taydii/NE [^aeiou']
+SFX T 0 taydu/NE [^aeiou']
+SFX T 0 teyda/NE [^aeiou']
+SFX T 0 taada/NE [^aeiou']
+SFX T 0 taadii/NE [^aeiou']
+SFX T 0 taadu/NE [^aeiou']
+SFX T 0 teena/NE [^aeiou']
+SFX T 0 teenii/NE [^aeiou']
+SFX T 0 teenu/NE [^aeiou']
+SFX T 0 teenna/NE [^aeiou']
+SFX T 0 tayada/NE [^aeiou']
+SFX T 0 tiina/NE [^aeiou']
+SFX T 0 tiinna/NE [^aeiou']
+
+# féminin en -da (bisadda, hooyada)
+SFX D Y 33
+SFX D 0 da/NE .
+SFX D 0 du/NE .
+SFX D 0 dii/NE .
+SFX D 0 dan/NE .
+SFX D 0 daan/NE .
+SFX D 0 daas/NE .
+SFX D 0 daasi/NE .
+SFX D 0 dani/NE .
+SFX D 0 daa/NE .
+SFX D 0 dee/NE .
+SFX D 0 diisa/NE .
+SFX D 0 diisii/NE .
+SFX D 0 diisu/NE .
+SFX D 0 deeda/NE .
+SFX D 0 deedii/NE .
+SFX D 0 deedu/NE .
+SFX D 0 dooda/NE .
+SFX D 0 doodii/NE .
+SFX D 0 doodu/NE .
+SFX D 0 dayda/NE .
+SFX D 0 daydii/NE .
+SFX D 0 daydu/NE .
+SFX D 0 deyda/NE .
+SFX D 0 daada/NE .
+SFX D 0 daadii/NE .
+SFX D 0 daadu/NE .
+SFX D 0 deena/NE .
+SFX D 0 deenii/NE .
+SFX D 0 deenu/NE .
+SFX D 0 deenna/NE .
+SFX D 0 dayada/NE .
+SFX D 0 diina/NE .
+SFX D 0 diinna/NE .
+
+# féminin en -o : magaalo → magaalada
+SFX O Y 32
+SFX O o ada/NE o
+SFX O o adu/NE o
+SFX O o adii/NE o
+SFX O o adan/NE o
+SFX O o adaan/NE o
+SFX O o adaas/NE o
+SFX O o adaasi/NE o
+SFX O o adani/NE o
+SFX O o adaa/NE o
+SFX O o adee/NE o
+SFX O o adiisa/NE o
+SFX O o adiisii/NE o
+SFX O o adiisu/NE o
+SFX O o adeeda/NE o
+SFX O o adeedii/NE o
+SFX O o adeedu/NE o
+SFX O o adooda/NE o
+SFX O o adoodii/NE o
+SFX O o adoodu/NE o
+SFX O o adayda/NE o
+SFX O o adaydii/NE o
+SFX O o adaydu/NE o
+SFX O o adeyda/NE o
+SFX O o adaada/NE o
+SFX O o adaadii/NE o
+SFX O o adaadu/NE o
+SFX O o adeena/NE o
+SFX O o adeenii/NE o
+SFX O o adeenu/NE o
+SFX O o adeenna/NE o
+SFX O o adayada/NE o
+SFX O o adiina/NE o
+
+# féminin en -l : hal → hasha
+SFX S Y 33
+SFX S l sha/NE l
+SFX S l shu/NE l
+SFX S l shii/NE l
+SFX S l shan/NE l
+SFX S l shaan/NE l
+SFX S l shaas/NE l
+SFX S l shaasi/NE l
+SFX S l shani/NE l
+SFX S l shaa/NE l
+SFX S l shee/NE l
+SFX S l shiisa/NE l
+SFX S l shiisii/NE l
+SFX S l shiisu/NE l
+SFX S l sheeda/NE l
+SFX S l sheedii/NE l
+SFX S l sheedu/NE l
+SFX S l shooda/NE l
+SFX S l shoodii/NE l
+SFX S l shoodu/NE l
+SFX S l shaaga/NE l
+SFX S l shayda/NE l
+SFX S l shaydii/NE l
+SFX S l shaydu/NE l
+SFX S l sheyda/NE l
+SFX S l shaada/NE l
+SFX S l shaadii/NE l
+SFX S l shaadu/NE l
+SFX S l sheena/NE l
+SFX S l sheenii/NE l
+SFX S l sheenu/NE l
+SFX S l sheenna/NE l
+SFX S l shayada/NE l
+SFX S l shiina/NE l
+
+# verbe, conjugaison 1, formes communes (keen → keenay, keenayaa)
+SFX V Y 44
+SFX V 0 ay/NE [^aeiou']
+SFX V 0 een/NE [^aeiou']
+SFX V 0 aa/NE [^aeiou']
+SFX V 0 aan/NE [^aeiou']
+SFX V 0 o/NE [^aeiou']
+SFX V 0 i/NE [^aeiou']
+SFX V 0 in/NE [^aeiou']
+SFX V 0 a/NE [^aeiou']
+SFX V 0 id/NE [^aeiou']
+SFX V 0 idda/NE [^aeiou']
+SFX V 0 ista/NE [^aeiou']
+SFX V 0 is/NE [^aeiou']
+SFX V 0 aya/NE [^aeiou']
+SFX V 0 aysa/NE [^aeiou']
+SFX V 0 ayo/NE [^aeiou']
+SFX V 0 ayso/NE [^aeiou']
+SFX V 0 ayno/NE [^aeiou']
+SFX V 0 ayaa/NE [^aeiou']
+SFX V 0 aysaa/NE [^aeiou']
+SFX V 0 aynaa/NE [^aeiou']
+SFX V 0 aysaan/NE [^aeiou']
+SFX V 0 ayaan/NE [^aeiou']
+SFX V 0 ayay/NE [^aeiou']
+SFX V 0 ayey/NE [^aeiou']
+SFX V 0 aysay/NE [^aeiou']
+SFX V 0 aynay/NE [^aeiou']
+SFX V 0 ayeen/NE [^aeiou']
+SFX V 0 eysa/NE [^aeiou']
+SFX V 0 eyo/NE [^aeiou']
+SFX V 0 eyso/NE [^aeiou']
+SFX V 0 eyno/NE [^aeiou']
+SFX V 0 eysaa/NE [^aeiou']
+SFX V 0 eynaa/NE [^aeiou']
+SFX V 0 eysaan/NE [^aeiou']
+SFX V 0 eyey/NE [^aeiou']
+SFX V 0 eysay/NE [^aeiou']
+SFX V 0 eynay/NE [^aeiou']
+SFX V 0 ey/NE [^aeiou']
+SFX V 0 ayn/NE [^aeiou']
+SFX V 0 aynin/NE [^aeiou']
+SFX V 0 nay/NE [^aeiou']
+SFX V 0 naa/NE [^aeiou']
+SFX V 0 no/NE [^aeiou']
+SFX V 0 ney/NE [^aeiou']
+
+# verbe, conjugaison 1, accord en t (keentay)
+SFX Q Y 8
+SFX Q 0 tay/NE [^aeiou']
+SFX Q 0 teen/NE [^aeiou']
+SFX Q 0 taa/NE [^aeiou']
+SFX Q 0 taan/NE [^aeiou']
+SFX Q 0 to/NE [^aeiou']
+SFX Q 0 tey/NE [^aeiou']
+SFX Q 0 tid/NE [^aeiou']
+SFX Q 0 teen/NE [^aeiou']
+
+# verbe, conjugaison 1, accord en d (qaadday)
+SFX R Y 9
+SFX R 0 day/NE [^aeiou']
+SFX R 0 deen/NE [^aeiou']
+SFX R 0 daa/NE [^aeiou']
+SFX R 0 daan/NE [^aeiou']
+SFX R 0 do/NE [^aeiou']
+SFX R 0 dey/NE [^aeiou']
+SFX R 0 did/NE [^aeiou']
+SFX R 0 diin/NE [^aeiou']
+SFX R 0 deen/NE [^aeiou']
+
+# verbe, conjugaison 1 en -l (dil → dishay, dillay)
+SFX X Y 13
+SFX X l shay/NE l
+SFX X l sheen/NE l
+SFX X l shaa/NE l
+SFX X l shaan/NE l
+SFX X l sho/NE l
+SFX X l shey/NE l
+SFX X l shid/NE l
+SFX X l shiin/NE l
+SFX X l sheen/NE l
+SFX X 0 lay/NE l
+SFX X 0 laa/NE l
+SFX X 0 lo/NE l
+SFX X 0 ley/NE l
+
+# verbe, conjugaison 2 (iibso → iibsaday)
+SFX Y Y 37
+SFX Y o aday/NE o
+SFX Y o atay/NE o
+SFX Y o anay/NE o
+SFX Y o ateen/NE o
+SFX Y o adeen/NE o
+SFX Y o adaa/NE o
+SFX Y o ataa/NE o
+SFX Y o annaa/NE o
+SFX Y o ataan/NE o
+SFX Y o adaan/NE o
+SFX Y o ado/NE o
+SFX Y o ato/NE o
+SFX Y o anno/NE o
+SFX Y o an/NE o
+SFX Y o anin/NE o
+SFX Y o ada/NE o
+SFX Y o anaya/NE o
+SFX Y o anaysa/NE o
+SFX Y o anayo/NE o
+SFX Y o anayso/NE o
+SFX Y o anayno/NE o
+SFX Y o anayaa/NE o
+SFX Y o anaysaa/NE o
+SFX Y o anaynaa/NE o
+SFX Y o anaysaan/NE o
+SFX Y o anayaan/NE o
+SFX Y o anayay/NE o
+SFX Y o anayey/NE o
+SFX Y o anaysay/NE o
+SFX Y o anaynay/NE o
+SFX Y o anayeen/NE o
+SFX Y o asho/NE o
+SFX Y o ashada/NE o
+SFX Y o ashadii/NE o
+SFX Y o ashadu/NE o
+SFX Y o adey/NE o
+SFX Y o atey/NE o
+
+# verbe, conjugaison 3 (samee → sameeyay, samaysay)
+SFX U Y 54
+SFX U ee eeyay/NE ee
+SFX U ee eeyey/NE ee
+SFX U ee eeyeen/NE ee
+SFX U ee eeyaa/NE ee
+SFX U ee eeyaan/NE ee
+SFX U ee eeyo/NE ee
+SFX U ee eeya/NE ee
+SFX U ee ee/NE ee
+SFX U ee aysay/NE ee
+SFX U ee eysay/NE ee
+SFX U ee aynay/NE ee
+SFX U ee eynay/NE ee
+SFX U ee ayseen/NE ee
+SFX U ee eyseen/NE ee
+SFX U ee aysaa/NE ee
+SFX U ee eysaa/NE ee
+SFX U ee aynaa/NE ee
+SFX U ee eynaa/NE ee
+SFX U ee aysaan/NE ee
+SFX U ee eysaan/NE ee
+SFX U ee ayso/NE ee
+SFX U ee eyso/NE ee
+SFX U ee ayno/NE ee
+SFX U ee eyno/NE ee
+SFX U ee ayn/NE ee
+SFX U ee eyn/NE ee
+SFX U ee aynin/NE ee
+SFX U ee eynin/NE ee
+SFX U ee aynta/NE ee
+SFX U ee eynta/NE ee
+SFX U ee ayntii/NE ee
+SFX U ee eyntii/NE ee
+SFX U ee aynaya/NE ee
+SFX U ee eynaya/NE ee
+SFX U ee aynayo/NE ee
+SFX U ee eynayo/NE ee
+SFX U ee aynaysa/NE ee
+SFX U ee eynaysa/NE ee
+SFX U ee aynayaa/NE ee
+SFX U ee eynayaa/NE ee
+SFX U ee aynaysaa/NE ee
+SFX U ee eynaysaa/NE ee
+SFX U ee aynaynaa/NE ee
+SFX U ee eynaynaa/NE ee
+SFX U ee aynayaan/NE ee
+SFX U ee eynayaan/NE ee
+SFX U ee aynaysaan/NE ee
+SFX U ee aynayay/NE ee
+SFX U ee eynayay/NE ee
+SFX U ee aynayey/NE ee
+SFX U ee eynayey/NE ee
+SFX U ee aynaysay/NE ee
+SFX U ee aynayeen/NE ee
+SFX U ee eynayeen/NE ee
+
+# clitique -na
+SFX N Y 1
+SFX N 0 na .
+
+# clitique -se
+SFX E Y 1
+SFX E 0 se .
