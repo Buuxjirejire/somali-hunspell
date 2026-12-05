@@ -1,21 +1,3 @@
----
-language:
-- so
-license: other
-license_name: mpl-2.0-or-lgpl-3.0-or-gpl-3.0
-license_link: LICENSE.md
-pretty_name: Open Somali spelling dictionary (Hunspell) v0.2
-tags:
-- somali
-- spell-checking
-- hunspell
-- libreoffice
-- low-resource-languages
-- african-languages
-size_categories:
-- 100K<n<1M
----
-
 # Open Somali spelling dictionary (Hunspell), version 0.2.0
 
 An open spelling dictionary for Somali (af-Soomaali), usable today in LibreOffice and in any
@@ -23,12 +5,14 @@ software that reads Hunspell dictionaries (Firefox, Thunderbird, macOS, Linux, O
 It is the first building block of an open Somali spelling and grammar checker developed by
 InnoVAI Djibouti (Dr Houssein Ahmed Assoweh) for all Somali speakers.
 
+Also available on Hugging Face: https://huggingface.co/datasets/Buux/somali-hunspell
+
 ## What is in this repository
 
 | Path | Content |
 |---|---|
 | `dist/so_SO.aff`, `dist/so_SO.dic` | Hunspell dictionary: affix rules and 318,858 entries |
-| `dist/dict-so-innovai-0.2.0.oxt` | LibreOffice extension (same dictionary) |
+| [`dict-so-innovai-0.2.0.oxt`](https://huggingface.co/datasets/Buux/somali-hunspell/resolve/main/dist/dict-so-innovai-0.2.0.oxt) | LibreOffice extension (same dictionary), hosted on Hugging Face |
 | `scripts/` | Python scripts that build and evaluate the dictionary |
 | `evaluation/jeu-fautes.tsv` | frozen test set of 1,000 simulated misspellings (misspelling → correct form) |
 | `evaluation/evaluation.json` | v0.2 evaluation results |
@@ -62,7 +46,7 @@ InnoVAI Djibouti (Dr Houssein Ahmed Assoweh) for all Somali speakers.
 
 ## Install
 
-- **LibreOffice:** Tools → Extension Manager → Add → `dict-so-innovai-0.2.0.oxt`, restart, then
+- **LibreOffice:** download [`dict-so-innovai-0.2.0.oxt`](https://huggingface.co/datasets/Buux/somali-hunspell/resolve/main/dist/dict-so-innovai-0.2.0.oxt), then Tools → Extension Manager → Add, restart, then
   set the language to Somali (Tools → Language, or the status bar).
 - **macOS (Pages, TextEdit, Mail):** copy `so_SO.aff` and `so_SO.dic` into `~/Library/Spelling/`.
 - **Command line:** `hunspell -d dist/so_SO file.txt`
@@ -86,5 +70,5 @@ GNU GPL 3.0 or later (the scheme used by the Mozilla and LibreOffice dictionarie
 
 ## Contributing
 
-Corrections from Somali speakers are the most valuable contribution: open a discussion on this
+Corrections from Somali speakers are the most valuable contribution: open an issue on this
 repository with the word, the context and the correct spelling.
